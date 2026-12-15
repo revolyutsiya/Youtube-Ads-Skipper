@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>Version:</b> 3.6.5 · <b>License:</b> MIT
+  <b>Version:</b> 3.7.0 · <b>License:</b> MIT
 </p>
 
 ---
@@ -19,7 +19,7 @@
 - **Fast ad skipping.** When an ad plays, the extension mutes it, speeds it up to 16x and jumps to the end. In testing, ads cleared in about **0.66 s** and videos started in about **1 s** (median 1.06 s).
 - **Stall recovery.** If an ad gets stuck, the extension tries a 3-step recovery. It moves to the next step after 100 ms with no progress, or after 400 ms of slow progress.
 - **Page ad hiding.** CSS removes feed ads, sidebar ads and ad end cards.
-- **Auto mode.** The extension detects YouTube's "Experiencing interruptions?" penalty and switches to the safest method on its own.
+- **Auto mode.** Skips player ads on the page and removes feed ads without touching YouTube's player data, so YouTube's "Experiencing interruptions?" penalty and its slow starts are avoided from the first video.
 - **Optional SponsorBlock.** Skips sponsor segments inside videos. It is off by default and uses a privacy-preserving lookup.
 - **Results panel.** The popup shows how many ads were skipped and how long they took.
 
@@ -51,7 +51,7 @@ Choose a mode from the popup.
 
 | Mode | Behaviour |
 |---|---|
-| **Auto** (default) | Starts with Layers 1 and 2. If YouTube shows the "Experiencing interruptions?" notice, or two videos take more than 4 s to start, that tab switches to Layer 2 only for the rest of the session. |
+| **Auto** (default) | Layer 2 only from the start, plus removal of feed ads and ad end cards. Player data is never modified, so YouTube has nothing to penalise. |
 | **Layer 1 + 2** | Strips ad data and skips player ads. |
 | **Layer 2 only** | Skips player ads without touching player data. Feed ads and ad end cards are still removed. |
 | **Observe** | Blocks nothing and only logs ads. Useful for testing and comparison. |
