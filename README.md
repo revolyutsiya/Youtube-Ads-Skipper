@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>Version:</b> 3.7.6 · <b>License:</b> MIT
+  <b>Version:</b> 3.8.0 · <b>License:</b> MIT
 </p>
 
 ---
